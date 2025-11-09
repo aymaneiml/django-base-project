@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <form action="register" method="post">
+        {% csrf_token %}
+        <label for="">first name: </label>
+        <input type="text" name="first_name" id="" placeholder="first name">
+        <br> <br>
+        <label for="">last name: </label>
+        <input type="text" name="last_name" id="" placeholder="last name">
+        <br> <br>
+        <label for="">username: </label>
+        <input type="text" name="username" id="" placeholder="username">
+        <br> <br>
+        <label for="">email: </label>
+        <input type="email" name="email" id="" placeholder="email">
+        <br> <br>
+        <label for="">password: </label>
+        <input type="password" name="password" id="" placeholder="password">
+        <br> <br>
+        <label for="">confirme password: </label>
+        <input type="password" name="confirme_password" id="" placeholder="confirme password">
+        <br> <br>
+        <input type="submit" value="register">
+    </form>
+
+    <div>
+        {% for message in messages %}
+        <h3>{{message}}</h3>
+        {% endfor %}
+    </div>
+    
+</body>
+</html>
